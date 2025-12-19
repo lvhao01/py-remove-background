@@ -1,0 +1,19 @@
+# ONNX Runtime - 用于运行ONNX模型
+# 注意：本项目使用ONNX Runtime，不需要PyTorch和torchvision
+
+# 如果有NVIDIA GPU且支持CUDA，使用GPU版本（推荐，速度更快）
+# onnxruntime-gpu>=1.16.0
+
+# 如果没有GPU或GPU不支持CUDA，使用CPU版本（默认）
+onnxruntime>=1.16.0
+
+# 图像处理
+pillow>=10.0.0
+numpy>=1.24.0
+
+# Hugging Face Hub
+huggingface-hub>=0.20.0
+
+# 打包工具
+pyinstaller>=6.0.0
+
